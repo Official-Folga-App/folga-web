@@ -1,0 +1,13 @@
+# 0001. Site estático no GitHub Pages
+
+- Status: proposto
+- Data: 2026-11-19
+
+## Decisão
+Astro com output estático e Tailwind (o handoff sugere Next.js ou Astro). Astro gera HTML puro sem
+runtime JS por padrão, o que casa com Pages (só arquivos estáticos) e com o HTML do handoff, que
+vira componentes quase diretamente. Repo público, porque Pages em repo privado exige plano pago.
+
+## Fontes
+- https://docs.astro.build/en/guides/deploy/github/
+- https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages
