@@ -1,6 +1,6 @@
 # Marca (símbolo, nome, favicon)
 
-Arquivos da marca para o site. Só a **marca visível** (símbolo, nome desenhado, favicon e cores); os textos da landing ainda não mudaram.
+Arquivos da marca para o site: símbolo, nome desenhado, favicon e cores.
 
 | Arquivo | Uso |
 |---|---|
