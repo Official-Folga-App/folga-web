@@ -9,13 +9,21 @@
   --inverse-bg: #111411;
   --inverse-text: #F2F4EF;
   --inverse-muted: #A9B1AA;
-  --accent: #C6F432;
-  --accent-ink: #111411;
-  --accent-soft: #EEF9C9;
-  --accent-soft-ink: #3D4A0C;
+  --accent: #7A5A1E;
+  --accent-ink: #F2F4EF;
+  --accent-soft: #F1E8D3;
+  --accent-soft-ink: #5B4210;
+  --accent-on-inverse: #C9A86A;
+  --accent-on-inverse-ink: #111411;
   --positive: #1F6F4A;
   --negative: #B6460F;
   --chart-muted: #E6E9E2;
+  --icon-muted: #8A928B;
+  --brand-ink: #111411;
+  --brand-paper: #F2F4EF;
+  --brand-brass: #C9A86A;
+  --brand-bronze: #7A5A1E;
+  --brand-tile-on-dark: #1A1E1A;
   --font-sans: Geist, system-ui, sans-serif;
   --font-mono: Geist Mono, ui-monospace, monospace;
   --radius-chip: 99px;
@@ -25,8 +33,25 @@
   --radius-card: 22px;
   --radius-cardLg: 26px;
   --radius-sheet: 28px;
+  --radius-toast: 18px;
+  --shadow-card: 0 10px 30px rgba(17,20,17,0.06);
+  --shadow-float: 0 12px 28px rgba(17,20,17,0.22);
+  --shadow-toast: 0 14px 34px rgba(17,20,17,0.25);
+  --shadow-input: 0 8px 24px rgba(17,20,17,0.06);
+  --shadow-capture-hero: 0 18px 40px rgba(17,20,17,0.18);
+  --shadow-sheet: 0 -10px 30px rgba(17,20,17,0.10);
+  --shadow-thumb: 0 1px 3px rgba(17,20,17,0.25);
+  --capture-ring: conic-gradient(from 200deg, #9AA19B, #FFFFFF, #B5BBB6, #E9ECE6, #9AA19B);
+  --capture-ring-hero: conic-gradient(from 120deg, #9AA19B, #FFFFFF, #B5BBB6, #E9ECE6, #9AA19B);
+  --font-features: "ss01", "tnum";
+  --lh-tight: 1;
+  --lh-heading: 1.08;
+  --lh-snug: 1.22;
+  --lh-compact: 1.42;
+  --lh-body: 1.5;
+  --scale-press: 0.97;
   --ease-standard: cubic-bezier(.2,.9,.3,1);
-  --ease-spring: cubic-bezier(.2,1.4,.4,1);
+  --ease-spring: cubic-bezier(.2,1.15,.4,1);
 }
 
 [data-theme="dark"] {
@@ -40,13 +65,16 @@
   --inverse-bg: #1A1E1A;
   --inverse-text: #F2F4EF;
   --inverse-muted: #A9B1AA;
-  --accent: #C6F432;
+  --accent: #C9A86A;
   --accent-ink: #111411;
-  --accent-soft: #26300C;
-  --accent-soft-ink: #D9F27A;
+  --accent-soft: #2B2412;
+  --accent-soft-ink: #E5CF9F;
+  --accent-on-inverse: #C9A86A;
+  --accent-on-inverse-ink: #111411;
   --positive: #7FD6A4;
   --negative: #FF9A66;
   --chart-muted: #2E342E;
+  --icon-muted: #8A928B;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -61,12 +89,18 @@
     --inverse-bg: #1A1E1A;
     --inverse-text: #F2F4EF;
     --inverse-muted: #A9B1AA;
-    --accent: #C6F432;
+    --accent: #C9A86A;
     --accent-ink: #111411;
-    --accent-soft: #26300C;
-    --accent-soft-ink: #D9F27A;
+    --accent-soft: #2B2412;
+    --accent-soft-ink: #E5CF9F;
+    --accent-on-inverse: #C9A86A;
+    --accent-on-inverse-ink: #111411;
     --positive: #7FD6A4;
     --negative: #FF9A66;
     --chart-muted: #2E342E;
-  }
+    --icon-muted: #8A928B;
+    }
 }
+
+/* ss01 + tnum em todo texto, como nas telas */
+body { font-feature-settings: var(--font-features); }
