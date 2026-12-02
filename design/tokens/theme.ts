@@ -193,7 +193,7 @@ export const theme = {
       "dark": "#1A1E1A"
     },
     "glyph": "#C9A86A",
-    "note": "Anel metálico (conic-gradient) igual nos dois temas: botão da barra (size.captureButton, fromDeg, size.captureOverlap = margin-top negativo do CSS; numa linha centralizada o botão sobe captureOverlap/2 = 18) e botão grande da tela Capturar (size.captureHero, heroFromDeg). O botão fica parado (mobile#188)."
+    "note": "Anel metálico (conic-gradient) igual nos dois temas: botão da barra (size.captureButton, fromDeg, size.captureOverlap = margin-top negativo do CSS; numa linha centralizada o botão sobe captureOverlap/2 = 18) e botão grande da tela Capturar (size.captureHero, heroFromDeg). O botão fica parado."
   },
   "motion": {
     "easing": {
